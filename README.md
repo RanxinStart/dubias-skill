@@ -1,6 +1,8 @@
-# dubias-skill
+# 一句话提示词
 
 > 请从 https://github.com/RanxinStart/dubias-skill/releases/latest 下载 dubias.skill，解压后阅读并执行 SKILL.md，使用本地参考库对当前模型生成的样本进行相似度对比，输出排名并说明结果的局限。
+
+## dubias-skill
 
 基于 [Ikaleio/dubias](https://github.com/Ikaleio/dubias) 的 Windows 本地模型指纹相似度匹配 skill，非上游官方项目。无需 Codex 账号：采样后使用随包参考库在本地评分，无需 Bun、Node.js、Python 或外部 API。
 
@@ -13,4 +15,5 @@
 ## 来源与许可
 
 SDK 与参考数据固定于上游 commit `99c77bca4a9e07c9d17b9f3e44fd0c274e3356b7`，SDK 的 TLS 后端改为 native-tls。上游 MIT 版权与许可声明随 skill 包以 `LICENSE-dubias` 提供，源码包中为 `crates/lmfpd/LICENSE`。
+
 
